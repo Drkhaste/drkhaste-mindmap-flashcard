@@ -1,0 +1,98 @@
+{
+ "acute-liver-failure": {
+  "file": "lesson-acute-liver-failure-20261221-135900.html",
+  "topics": 10,
+  "sections": 62,
+  "chars": 51051
+ },
+ "acute-viral-hepatitis": {
+  "file": "lesson-acute-viral-hepatitis-20261221-135858.html",
+  "topics": 10,
+  "sections": 66,
+  "chars": 61024
+ },
+ "bilirubin-metabolism": {
+  "file": "lesson-bilirubin-metabolism-20261221-135859.html",
+  "topics": 8,
+  "sections": 44,
+  "chars": 37772
+ },
+ "diarrhea-and-constipation": {
+  "file": "lesson-diarrhea-and-constipation-20261221-135916.html",
+  "topics": 12,
+  "sections": 58,
+  "chars": 84978
+ },
+ "esophageal-diseases": {
+  "file": "lesson-esophageal-diseases-20261221-135913.html",
+  "topics": 11,
+  "sections": 71,
+  "chars": 66050
+ },
+ "gallbladder-disorders": {
+  "file": "lesson-gallbladder-disorders-20261221-135917.html",
+  "topics": 12,
+  "sections": 82,
+  "chars": 76182
+ },
+ "gastrointestinal-cancers": {
+  "file": "lesson-gastrointestinal-cancers-20261221-135910.html",
+  "topics": 11,
+  "sections": 78,
+  "chars": 63436
+ },
+ "gi-bleeding": {
+  "file": "lesson-gi-bleeding-20261221-135909.html",
+  "topics": 12,
+  "sections": 63,
+  "chars": 76566
+ },
+ "inflammatory-bowel-disease": {
+  "file": "lesson-inflammatory-bowel-disease-20261221-135914.html",
+  "topics": 11,
+  "sections": 50,
+  "chars": 76006
+ },
+ "irritable-bowel-syndrome": {
+  "file": "lesson-irritable-bowel-syndrome-20261221-135903.html",
+  "topics": 11,
+  "sections": 38,
+  "chars": 39968
+ },
+ "jaundice": {
+  "file": "lesson-jaundice-20261221-135905.html",
+  "topics": 11,
+  "sections": 54,
+  "chars": 68374
+ },
+ "liver-cirrhosis": {
+  "file": "lesson-liver-cirrhosis-20261221-135902.html",
+  "topics": 12,
+  "sections": 67,
+  "chars": 118089
+ },
+ "liver-diseases": {
+  "file": "lesson-liver-diseases-20261221-135907.html",
+  "topics": 11,
+  "sections": 75,
+  "chars": 80183
+ },
+ "malabsorption-gi-disorders": {
+  "file": "lesson-malabsorption-gi-disorders-20261221-135908.html",
+  "topics": 10,
+  "sections": 75,
+  "chars": 64971
+ },
+ "pancreatic-diseases": {
+  "file": "lesson-pancreatic-diseases-20261221-135911.html",
+  "topics": 12,
+  "sections": 50,
+  "chars": 74732
+ },
+ "peptic-ulcer": {
+  "file": "lesson-peptic-ulcer-20261221-135906.html",
+  "topics": 12,
+  "sections": 67,
+  "chars": 63699
+ }
+}
